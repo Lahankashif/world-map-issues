@@ -1,0 +1,122 @@
+[
+    {
+        "countrycode": "PK",
+        "vulnerability": 0.55,
+        "readiness": 0.38,
+        "gainIndex": 41.2
+    },
+    {
+        "countrycode": "IN",
+        "vulnerability": 0.54,
+        "readiness": 0.39,
+        "gainIndex": 45.0
+    },
+    {
+        "countrycode": "BD",
+        "vulnerability": 0.56,
+        "readiness": 0.36,
+        "gainIndex": 39.8
+    },
+    {
+        "countrycode": "NP",
+        "vulnerability": 0.52,
+        "readiness": 0.35,
+        "gainIndex": 42.1
+    },
+    {
+        "countrycode": "LK",
+        "vulnerability": 0.5,
+        "readiness": 0.42,
+        "gainIndex": 49.5
+    },
+    {
+        "countrycode": "CN",
+        "vulnerability": 0.47,
+        "readiness": 0.5,
+        "gainIndex": 59.8
+    },
+    {
+        "countrycode": "US",
+        "vulnerability": 0.4,
+        "readiness": 0.65,
+        "gainIndex": 70.4
+    },
+    {
+        "countrycode": "CA",
+        "vulnerability": 0.38,
+        "readiness": 0.67,
+        "gainIndex": 74.2
+    },
+    {
+        "countrycode": "DE",
+        "vulnerability": 0.36,
+        "readiness": 0.68,
+        "gainIndex": 76.3
+    },
+    {
+        "countrycode": "FR",
+        "vulnerability": 0.37,
+        "readiness": 0.66,
+        "gainIndex": 73.1
+    },
+    {
+        "countrycode": "BR",
+        "vulnerability": 0.5,
+        "readiness": 0.45,
+        "gainIndex": 55.9
+    },
+    {
+        "countrycode": "MX",
+        "vulnerability": 0.49,
+        "readiness": 0.47,
+        "gainIndex": 56.3
+    },
+    {
+        "countrycode": "ZA",
+        "vulnerability": 0.53,
+        "readiness": 0.41,
+        "gainIndex": 48.2
+    },
+    {
+        "countrycode": "NG",
+        "vulnerability": 0.58,
+        "readiness": 0.34,
+        "gainIndex": 37.4
+    },
+    {
+        "countrycode": "KE",
+        "vulnerability": 0.56,
+        "readiness": 0.37,
+        "gainIndex": 40.3
+    },
+    {
+        "countrycode": "AU",
+        "vulnerability": 0.42,
+        "readiness": 0.63,
+        "gainIndex": 71.5
+    },
+    {
+        "countrycode": "RU",
+        "vulnerability": 0.46,
+        "readiness": 0.52,
+        "gainIndex": 61.7
+    },
+    {
+        "countrycode": "ID",
+        "vulnerability": 0.53,
+        "readiness": 0.43,
+        "gainIndex": 51.1
+    },
+    {
+        "countrycode": "JP",
+        "vulnerability": 0.39,
+        "readiness": 0.64,
+        "gainIndex": 72.9
+    },
+    {
+        "countrycode": "GB",
+        "vulnerability": 0.35,
+        "readiness": 0.69,
+        "gainIndex": 78.6
+    }
+]

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Leaflet.js CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+  <div class="flex flex-col md:flex-row h-screen">
+
+    <!-- Sidebar -->
+    <aside class="w-full md:w-1/4 bg-white shadow-lg p-6 overflow-y-auto">
+      <h2 class="text-2xl font-bold mb-4">World Issues Panel</h2>
+
+      <div class="mb-4">
+        <label for="issueFilter">Filter by Issue</label>
+        <select id="issueFilter">
+          <option value="all">All</option>
+          <option value="hunger">Hunger</option>
+          <option value="education">Education</option>
+          <option value="climate">Climate</option>
+        </select>
+
+
+      </div>
+
+      <div class="mb-4">
+        <label class="block font-semibold mb-1">Search Country</label>
+        <input type="text" placeholder="e.g., Kenya" class="w-full border rounded p-2" id="selectCountry" />
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-2">Selected Country Info</h3>
+        <div class="space-y-2 text-sm">
+          <p><strong>Country:</strong> <span id="countryName">N/A</span></p>
+          <p><strong>Status:</strong> <span id="status">No data</span></p>
+          <p><strong>Confidence:</strong> <span id="confidence">--%</span></p>
+          <p><strong>Keywords:</strong> <span id="keywords">None</span></p>
+
+        </div>
+      </div>
+    </aside>
+
+    <!-- Map Container -->
+    <main class="flex-1">
+      <div id="map" class="h-full w-full"></div>
+    </main>
+
+  </div>
+
+  <!-- Leaflet JS Map Script -->
+  <script src="./index.js">
+
+  </script>
+</body>
+
+</html>
